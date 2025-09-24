@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careermind AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="w-full max-w-2xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col h-[90vh] md:h-[80vh]">
+                <div class="bg-indigo-600 text-white p-4 text-center">
+            <h1 class="text-2xl font-semibold">Careermind AI</h1>
+        </div>
+
+                <div id="chat-history" class="p-4 flex-grow overflow-y-auto chat-container">
+                        <div class="flex items-start mb-4">
+                <div class="bg-gray-200 text-gray-800 p-3 rounded-xl max-w-xs md:max-w-md">
+                    <p>Hello! I'm Careermind AI, your personal career and skills advisor. I can help you explore your future. Let's start with a quick quiz to find the best career stream for you!</p>
+                </div>
+            </div>
+                        <div id="quiz-container" class="mt-8 flex flex-col items-center">
+                            </div>
+        </div>
+
+                <div id="input-area" class="p-4 bg-white border-t border-gray-200 flex items-center">
+            <input type="text" id="user-input" class="flex-grow p-3 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="Ask about career paths, skills, and more...">
+            <button id="send-btn" class="ml-2 px-6 py-3 bg-indigo-600 text-white rounded-full font-semibold hover:bg-indigo-700 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                Send
+            </button>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>

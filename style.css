@@ -1,0 +1,25 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+}
+.chat-container {
+    height: calc(100vh - 120px);
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+.quiz-option {
+    background-color: #e5e7eb;
+    color: #1f2937;
+    padding: 1rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+.quiz-option:hover {
+    background-color: #d1d5db;
+}
+.quiz-option:active {
+    transform: scale(0.98);
+}
